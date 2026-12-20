@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_cost,selling_price,reorder_level
+P001,Electronics Product 01,Electronics,3509.93,4806.64,34
+P002,Home Product 02,Home & Kitchen,3174.47,3800.12,53
+P003,Fashion Product 03,Fashion,4393.23,6724.15,47
+P004,Beauty Product 04,Beauty,681.14,936.7,50
+P005,Sports Product 05,Sports,1744.1,2813.9,50
+P006,Electronics Product 06,Electronics,3723.7,5107.83,43
+P007,Home Product 07,Home & Kitchen,1115.31,1591.87,54
+P008,Fashion Product 08,Fashion,3745.02,5489.57,17
+P009,Beauty Product 09,Beauty,3440.42,4566.34,18
+P010,Sports Product 10,Sports,4031.87,6205.82,58
+P011,Electronics Product 11,Electronics,972.52,1345.35,37
+P012,Home Product 12,Home & Kitchen,795.79,1186.94,16
+P013,Fashion Product 13,Fashion,3382.06,5525.46,33
+P014,Beauty Product 14,Beauty,1742.61,2413.13,29
+P015,Sports Product 15,Sports,949.88,1154.07,45
+P016,Electronics Product 16,Electronics,1113.86,1653.98,36
+P017,Home Product 17,Home & Kitchen,2034.73,3187.08,43
+P018,Fashion Product 18,Fashion,1488.17,2330.67,46
+P019,Beauty Product 19,Beauty,3644.87,4897.75,55
+P020,Sports Product 20,Sports,3109.33,3793.0,27
+P021,Electronics Product 21,Electronics,995.6,1148.6,50
+P022,Home Product 22,Home & Kitchen,3032.05,4555.91,50
+P023,Fashion Product 23,Fashion,3539.59,4882.72,37
+P024,Beauty Product 24,Beauty,732.31,884.09,40
+P025,Sports Product 25,Sports,3047.6,4222.6,53
+P026,Electronics Product 26,Electronics,3470.69,5092.75,40
+P027,Home Product 27,Home & Kitchen,2544.68,3637.88,50
+P028,Fashion Product 28,Fashion,254.98,348.9,28
+P029,Beauty Product 29,Beauty,1059.88,1435.36,59
+P030,Sports Product 30,Sports,1144.65,1349.72,53
+P031,Electronics Product 31,Electronics,1352.46,1753.87,34
+P032,Home Product 32,Home & Kitchen,2559.8,3947.08,44
+P033,Fashion Product 33,Fashion,3029.69,4099.76,33
+P034,Beauty Product 34,Beauty,851.34,988.71,51
+P035,Sports Product 35,Sports,514.41,777.37,46
+P036,Electronics Product 36,Electronics,826.37,1157.35,35
+P037,Home Product 37,Home & Kitchen,787.13,1179.25,37
+P038,Fashion Product 38,Fashion,1788.87,2326.88,35
+P039,Beauty Product 39,Beauty,2880.64,3833.86,58
+P040,Sports Product 40,Sports,636.87,1038.7,18
+P041,Electronics Product 41,Electronics,4099.58,6148.77,35
+P042,Home Product 42,Home & Kitchen,4364.99,6719.36,26
+P043,Fashion Product 43,Fashion,3259.98,4481.43,48
+P044,Beauty Product 44,Beauty,542.19,868.21,27
+P045,Sports Product 45,Sports,2116.3,2647.88,47
+P046,Electronics Product 46,Electronics,2656.98,3290.37,28
+P047,Home Product 47,Home & Kitchen,3871.97,5921.25,37
+P048,Fashion Product 48,Fashion,2012.57,2945.71,47
+P049,Beauty Product 49,Beauty,2678.35,3950.36,43
+P050,Sports Product 50,Sports,1941.24,2272.82,18

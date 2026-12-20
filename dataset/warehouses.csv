@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,city,state,warehouse_capacity
+W001,Surat Central Warehouse,Surat,Gujarat,12000
+W002,Mumbai Distribution Hub,Mumbai,Maharashtra,18000
+W003,Delhi North Warehouse,Delhi,Delhi,15000
+W004,Bengaluru South Hub,Bengaluru,Karnataka,14000
+W005,Jaipur West Warehouse,Jaipur,Rajasthan,10000
