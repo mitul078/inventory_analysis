@@ -20,55 +20,6 @@ The analysis focuses on answering the following business questions:
 - **Power BI:** Data modeling, DAX measures, interactive dashboards and visualization.
 
 
-## SQL Analysis
-
-PostgreSQL was used to perform the following analysis:
-
-1. Inventory stock classification using reorder levels.
-2. Identification of low-stock and out-of-stock products.
-3. Identification of overstocked products.
-4. Inventory valuation using product unit costs.
-5. Warehouse-wise inventory movement analysis.
-6. Product-wise sales quantity and revenue analysis.
-7. Warehouse-wise stock availability and damaged stock analysis.
-8. Comparison of product sales and current inventory levels.
-
-## Power BI Dashboard
-
-The Power BI report is organized into three analytical pages.
-
-### Page 1 – Inventory Overview
-
-- Total Inventory Value
-- Available Stock
-- Low Stock Records
-- Out-of-Stock Records
-- Damaged Quantity
-- Stock Status Distribution
-- Inventory Value by Warehouse
-- Stock Health by Warehouse
-- Inventory Movement by Warehouse
-
-### Page 2 – Warehouse Performance
-
-- Total Warehouses
-- Total Orders
-- Delayed Orders
-- Average Delivery Time
-- Capacity Utilization
-- Total Orders by Warehouse
-- Delayed Orders by Warehouse
-- Average Delivery Time by Warehouse
-- Capacity Utilization by Warehouse
-
-### Page 3 – Inventory Insights
-
-- Current Stock by Warehouse
-- Damaged Units by Warehouse
-- Stockout Products by Warehouse
-- Top 10 Overstock Products
-- Stock Records by Stock Status
-
 ## Key Business Findings
 
 ### 1. Inventory Health
